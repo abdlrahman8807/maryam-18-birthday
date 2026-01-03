@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryam | Level 18</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+
+<body>
+    <div class="main-card">
+        <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <p>celebrate_maryam.sh</p>
+        </div>
+        <div class="terminal-body">
+            <h1 id="binary-title">01001000 01000010 01000100</h1>
+            <p class="typing-text"></p>
+            <div class="counter-section">
+                <p>لقد كنتِ رائعة لمدة:</p>
+                <div id="timer"><span id="days"></span> <small>يوم</small></div>
+            </div>
+            <button id="secret-btn" onclick="showSecret()">Decrypt Message</button>
+            <div class="footer-note">
+                <p>// Created by: Abdulrahman</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay" class="overlay">
+        <div class="secret-box">
+            <div class="terminal-header">
+                <span>secret_msg.txt</span>
+                <span class="close-btn" onclick="closeSecret()">×</span>
+            </div>
+            <div id="secret-text"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
